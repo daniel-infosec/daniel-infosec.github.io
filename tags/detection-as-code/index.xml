@@ -18,7 +18,7 @@
 				<link>https://catscrdl.io/blog/detectionascodematurity/</link>
 				<pubDate>Thu, 25 Jul 2024 00:00:00 +0000</pubDate>
 				<guid>https://catscrdl.io/blog/detectionascodematurity/</guid>
-				<description>&lt;h1 id=&#34;detection-as-code-a-maturity-framework&#34;&gt;Detection as Code: A Maturity Framework&lt;/h1&gt;&#xA;&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;In the ever-evolving landscape of cybersecurity, the methodologies and tools we rely on are continually advancing. One of the latest trends is Detection as Code (DaC), which promises to revolutionize threat detection by integrating software engineering practices into security operations. Having worked in an organization that practices DaC for several years, I&amp;rsquo;ve come to realize that it&amp;rsquo;s not simply a matter of whether or not to adopt DaC.&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;detection-as-code-a-maturity-framework&#34;&gt;Detection as Code: A Maturity Framework&lt;/h2&gt;&#xA;&lt;h3 id=&#34;introduction&#34;&gt;Introduction&lt;/h3&gt;&#xA;&lt;p&gt;In the ever-evolving landscape of cybersecurity, the methodologies and tools we rely on are continually advancing. One of the latest trends is Detection as Code (DaC), which promises to revolutionize threat detection by integrating software engineering practices into security operations. Having worked in an organization that practices DaC for several years, I&amp;rsquo;ve come to realize that it&amp;rsquo;s not simply a matter of whether or not to adopt DaC.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
