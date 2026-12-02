@@ -2,13 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://catscrdl.io/tags/agentic-coding/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://catscrdl.io/blog/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://catscrdl.io/tags/burnout/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://catscrdl.io/categories/</loc>
@@ -63,6 +57,65 @@
                 hreflang="nl"
                 href="https://catscrdl.io/nl/categories/"
                 />
+  </url><url>
+    <loc>https://catscrdl.io/tags/</loc>
+    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://catscrdl.io/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://catscrdl.io/fr/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pl"
+                href="https://catscrdl.io/pl/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt"
+                href="https://catscrdl.io/pt/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://catscrdl.io/de/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://catscrdl.io/es/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://catscrdl.io/zh-cn/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-TW"
+                href="https://catscrdl.io/zh-tw/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja"
+                href="https://catscrdl.io/ja/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="nl"
+                href="https://catscrdl.io/nl/tags/"
+                />
+  </url><url>
+    <loc>https://catscrdl.io/tags/agentic-coding/</loc>
+    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://catscrdl.io/tags/burnout/</loc>
+    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://catscrdl.io/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
@@ -128,59 +181,6 @@
   </url><url>
     <loc>https://catscrdl.io/tags/software-engineering/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://catscrdl.io/tags/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://catscrdl.io/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pl"
-                href="https://catscrdl.io/pl/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="https://catscrdl.io/fr/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt"
-                href="https://catscrdl.io/pt/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="de"
-                href="https://catscrdl.io/de/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://catscrdl.io/es/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://catscrdl.io/zh-cn/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-TW"
-                href="https://catscrdl.io/zh-tw/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja"
-                href="https://catscrdl.io/ja/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="nl"
-                href="https://catscrdl.io/nl/tags/"
-                />
   </url><url>
     <loc>https://catscrdl.io/blog/flowwork/</loc>
     <lastmod>2026-08-15T00:00:00+00:00</lastmod>
@@ -299,10 +299,10 @@
     <loc>https://catscrdl.io/about/</loc>
     <lastmod>2021-02-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://catscrdl.io/tags/2fa/</loc>
+    <loc>https://catscrdl.io/tags/mfa/</loc>
     <lastmod>2020-07-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://catscrdl.io/tags/mfa/</loc>
+    <loc>https://catscrdl.io/tags/2fa/</loc>
     <lastmod>2020-07-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://catscrdl.io/blog/regardingsms2fa/</loc>
@@ -355,5 +355,7 @@
   </url><url>
     <loc>https://catscrdl.io/tags/wikipedia/</loc>
     <lastmod>2019-04-14T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://catscrdl.io/contact/</loc>
   </url>
 </urlset>
